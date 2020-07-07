@@ -1,5 +1,3 @@
-# Overview
-
 <br>
 
 The application resides in the piplada repository as "piplada.py". You only need to work with this file.
