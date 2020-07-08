@@ -6,9 +6,6 @@ Once Python is up and running, download the latest build of Piplada from [Releas
 
 The current stable version can be found on releases page. In case you wish to enjoy more functionality at the cost of reduced stability, you can download the unstable version by downloading the master branch. [[Download](https://github.com/aviral36/piplada/archive/master.zip)]
 
-<img align = "right" src = "https://github.com/aviral36/piplada/blob/master/wiki/app_icon.PNG">
-
-<br>
 
 Download the ZIP folder and extract the files. Open piplada.py to execute the application. 
 
