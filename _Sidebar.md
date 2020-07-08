@@ -1,5 +1,6 @@
 ![piplada icon](https://github.com/aviral36/piplada/blob/master/wiki/app_icon.PNG?&s=200)
-Piplada
+
+# Piplada
 
 ***
 
