@@ -5,6 +5,6 @@
 - [Home](https://github.com/aviral36/piplada/wiki)
 - [Getting Started](https://github.com/aviral36/piplada/wiki/Getting-Started)
 - [Installation](https://github.com/aviral36/piplada/wiki/Installation)
-
+- [What's New?](https://github.com/aviral36/piplada/wiki/What's-New%3F)
 ***
 
