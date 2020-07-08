@@ -10,9 +10,6 @@ The main window consists of a command row, a show pointer radio button, command 
 
 **NOTE:** Newer versions may have some UI changes which may not be reflected here instantly.
 
-<img align="right" src="https://github.com/aviral36/piplada/blob/master/wiki/window_1.PNG">
-
-
 #### Command Row
 
 The command row has two input fields. The option menu lists out two options - "Move" and "Rotate", followed by an entry box to input a numeric value. <br>
@@ -30,6 +27,8 @@ The numeric value you enter specifies the units to move forward (in case of "Mov
 > Rotate pointer 90
 >```
 >rotates pointer 90 degrees anti-clockwise. <br> This means if the pointer was facing x-axis, it now faces the positive y-axis.
+
+<img align="right" src="https://github.com/aviral36/piplada/blob/master/wiki/window_1.PNG">
 
 #### Show pointer Button
 
@@ -60,14 +59,15 @@ as the resulting move information.
 
 #### Command Window
 
-Command window
+The command window is the large dull gray screen present in the lower half of your Piplada application. It displays the current motion information which has been fed into it. Any changes to this information will be reflected here.
 
 #### Configuration Window
- 
-a config window
+
+The configuration window resides below the command window and shows configuration settings of the Piplada canvas. It shows the current status of the 'show pointer' button. It will show speed information, color, and bg-color info in future releases.
+
 
 #### Generate Button
 
-generate button.
+The Generate button creates a Piplada canvas and uses your motion information to draw the vector on this canvas. Clicking on the Generate button while the previous vector is being drawn terminates the existing drawing and instantly starts drawing on the basis of new information fed into it.
 
  
