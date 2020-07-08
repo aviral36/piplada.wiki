@@ -4,12 +4,13 @@ The application resides in the piplada repository as "piplada.py". You only need
 <br>
 ## Version 1.0.2 beta release
 
-<img align="right" src="https://github.com/aviral36/piplada/blob/master/wiki/window_1.PNG">
-
 <br>
 
-The main window consists of a command row, a show pointer radio button, command edit buttons - add entry, delete entry and delete all, a command window, a configuration window, and a generate button.
+The main window consists of a command row, a show pointer radio button, command edit buttons - add entry, delete entry and delete all, a command window, a configuration window, and a generate button. 
 
+**NOTE:** Newer versions may have some UI changes which may not be reflected here instantly.
+
+<img align="right" src="https://github.com/aviral36/piplada/blob/master/wiki/window_1.PNG">
 
 
 #### Command Row
@@ -20,20 +21,42 @@ The **Rotate** option rotates the pointer in anti-clockwise direction, by degree
 The numeric value you enter specifies the units to move forward (in case of "Move"), and degrees to rotate anti-clockwise ("in case of "Rotate").
 <br>
 > **For example:**<br>
-> "Move" pointer "200" moves pointer 200 in the direction it faces.<br>
-> "Rotate" pointer "90" rotates pointer 90 degrees anti-clockwise. <br> This means if the pointer was facing x-axis, it now faces the positive y-axis.
+> ```python 
+> Move pointer 200 
+>``` 
+> moves pointer 200 in the direction it faces.<br>
+>
+> ```python
+> Rotate pointer 90
+>```
+>rotates pointer 90 degrees anti-clockwise. <br> This means if the pointer was facing x-axis, it now faces the positive y-axis.
 
 #### Show pointer Button
 
-This is a text on show pointer.
+The show pointer radio button tells whether the arrow will be visible on canvas or hidden. By default, the arrow is hidden. Any update to the pointer status will be reflected on the configuration window at the bottom of the screen.
 
 #### Add Entry Button
 
-add entry button
+The add entry button adds the command row into the code-base. Any changes will be reflected on the command window displayed below this button. You will need to use this button every time you want to add a move in your fractal motion data.
 
 #### Remove Entry Button
 
-remove entry button
+The remove entry button removes the most recent move fed into the motion information while keeping the rest intact. For instance, if the board has motion information: 
+
+```python
+Move pointer 100 pixels forward
+Rotate pointer 120 degrees
+Move pointer 100 pixels forward 
+```
+
+Using the Remove Entry button yields:
+
+```python
+Move pointer 100 pixels forward
+Rotate pointer 120 degrees 
+```
+
+as the resulting move information.
 
 #### Command Window
 
