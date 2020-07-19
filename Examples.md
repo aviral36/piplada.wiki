@@ -1,4 +1,4 @@
-This page lists out some examples of the power of piplada. <br>
+This page lists out some examples of figures that can be generated using piplada. <br>
 
 ## Elementary Figures
 
