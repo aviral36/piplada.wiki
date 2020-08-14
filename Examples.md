@@ -105,3 +105,39 @@ Config Commands:
 > ```
 
 This command instructs pointer to move 2 pixels, then change its trajectory by 1 degree. This generates an approximate circle on the canvas.  
+
+
+## Complex Figures
+
+### Spoked Hexagon
+
+
+<img align="right" src="https://github.com/aviral36/piplada/blob/master/wiki/spoked_hexagon.gif">
+
+<br>
+
+Command:
+
+> ```python
+> Move pointer 40 pixels forward
+> Rotate pointer by 300 degrees
+> Move pointer 40 pixels forward
+> Rotate pointer by 120 degrees
+> Move pointer 40 pixels forward
+> Rotate pointer by 300 degrees
+> Move pointer 40 pixels forward
+> Rotate pointer by 60 degrees
+> ```
+
+Config Commands: 
+
+> ```python
+> pointer: hidden
+> speed: normal
+> bg_color = "gold" 
+> line color = "red"
+> ```
+
+This generates a hexagon of side 120, with a spoke of length 40 on each side protruding at an angle of 60 degrees from the surface. 
+
+<br>
