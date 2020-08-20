@@ -141,3 +141,30 @@ Config Commands:
 This generates a hexagon of side 120, with a spoke of length 40 on each side protruding at an angle of 60 degrees from the surface. 
 
 <br>
+
+### Regular Icosagon
+
+
+<img align="left" src="https://github.com/aviral36/piplada/blob/master/wiki/icosagon.gif">
+
+<br>
+
+Command:
+
+> ```python
+> Move pointer 200 pixels forward
+> Rotate pointer by 162 degrees
+> ```
+
+Config Commands: 
+
+> ```python
+> pointer: hidden
+> speed: normal
+> bg_color = "white" 
+> line color = "navy"
+> ```
+
+This generates a 20-sided polygon, called an icosagon. The internal angle in an icosagon is 162 degrees, with the spoke length of this polygon being 200 pixels.
+
+<br>
